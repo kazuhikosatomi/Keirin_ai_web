@@ -34,6 +34,14 @@
       "href": "./public/latest/car7/v48/index.html"
     },
     {
+      "venue_id": "v53",
+      "title": "奈良 FⅠ チャリロト杯（最終日）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v53/index.html"
+    },
+    {
       "venue_id": "v61",
       "title": "玉野 FⅠ 西日本カップ 吉田実記念杯（最終日）",
       "publish_group": "other",
