@@ -10,6 +10,14 @@
       "href": "./public/latest/car7/v28/index.html"
     },
     {
+      "venue_id": "v36",
+      "title": "小田原 FⅠ 日刊スポーツ杯争奪戦（初日）",
+      "publish_group": "other",
+      "time_type": "day",
+      "status": "ready",
+      "href": "./public/latest/car7/v36/index.html"
+    },
+    {
       "venue_id": "v45",
       "title": "豊橋 FⅡ ＣＴＣなら３分前まで買える杯（2日目）",
       "publish_group": "other",
