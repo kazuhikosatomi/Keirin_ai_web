@@ -2,6 +2,14 @@
   "date": "2026-12-01",
   "items": [
     {
+      "venue_id": "v28",
+      "title": "立川 FⅡ サンケイスポーツ杯（初日）",
+      "publish_group": "other",
+      "time_type": "morning",
+      "status": "ready",
+      "href": "./public/latest/car7/v28/index.html"
+    },
+    {
       "venue_id": "v45",
       "title": "豊橋 FⅡ ＣＴＣなら３分前まで買える杯（2日目）",
       "publish_group": "other",
