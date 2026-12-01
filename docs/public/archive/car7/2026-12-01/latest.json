@@ -64,6 +64,14 @@
       "time_type": "midnight",
       "status": "ready",
       "href": "./public/latest/car7/v62/index.html"
+    },
+    {
+      "venue_id": "v87",
+      "title": "熊本 FⅡ 競輪データならＢｅｔｉｍｏ杯（2日目）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v87/index.html"
     }
   ]
 }
