@@ -32,6 +32,14 @@
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v45/index.html"
+    },
+    {
+      "venue_id": "v48",
+      "title": "四日市 FⅠ 前検日コメならウィンチケット杯（2日目）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v48/index.html"
     }
   ]
 }
