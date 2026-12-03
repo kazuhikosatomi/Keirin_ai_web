@@ -1,61 +1,53 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "venue_id": "v22",
-      "title": "前橋 FⅡ オッズＰＡＲＫでチケチャレ杯（初日）",
+      "title": "前橋 FⅡ オッズＰＡＲＫでチケチャレ杯（2日目）",
       "publish_group": "other",
       "time_type": "midnight",
       "status": "ready",
       "href": "./public/latest/car7/v22/index.html"
     },
     {
-      "venue_id": "v28",
-      "title": "立川 FⅡ サンケイスポーツ杯（最終日）",
+      "venue_id": "v26",
+      "title": "西武園 FⅠ 東京スポーツ杯（初日）",
       "publish_group": "other",
-      "time_type": "morning",
+      "time_type": "night",
       "status": "ready",
-      "href": "./public/latest/car7/v28/index.html"
+      "href": "./public/latest/car7/v26/index.html"
     },
     {
       "venue_id": "v34",
-      "title": "川崎 FⅡ オッズパーク杯（初日）",
+      "title": "川崎 FⅡ オッズパーク杯（2日目）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v34/index.html"
-    },
-    {
-      "venue_id": "v36",
-      "title": "小田原 FⅠ 日刊スポーツ杯争奪戦（最終日）",
-      "publish_group": "other",
-      "time_type": "day",
-      "status": "ready",
-      "href": "./public/latest/car7/v36/index.html"
+      "status": "waiting",
+      "message": "AI予想は後ほど公開予定"
     },
     {
       "venue_id": "v38",
-      "title": "静岡 FⅡ 旨い！日本盛生原酒ボトル缶杯（2日目）",
+      "title": "静岡 FⅡ 旨い！日本盛生原酒ボトル缶杯（最終日）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
       "href": "./public/latest/car7/v38/index.html"
     },
     {
-      "venue_id": "v48",
-      "title": "四日市 FⅠ 前検日コメならウィンチケット杯（最終日）",
+      "venue_id": "v74",
+      "title": "高知 FⅡ 仲間と繋がるＴＩＰＳＴＡＲ杯（初日）",
       "publish_group": "other",
-      "time_type": "night",
+      "time_type": "morning",
       "status": "ready",
-      "href": "./public/latest/car7/v48/index.html"
+      "href": "./public/latest/car7/v74/index.html"
     },
     {
       "venue_id": "v75",
-      "title": "松山 FⅡ スマパチ シャンフロ×ＷＴ杯（初日）",
+      "title": "松山 FⅡ スマパチ シャンフロ×ＷＴ杯（2日目）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v75/index.html"
+      "status": "waiting",
+      "message": "AI予想は後ほど公開予定"
     }
   ]
 }
