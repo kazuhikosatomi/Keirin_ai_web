@@ -18,6 +18,14 @@
       "href": "./public/latest/car7/v28/index.html"
     },
     {
+      "venue_id": "v34",
+      "title": "川崎 FⅡ オッズパーク杯（初日）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v34/index.html"
+    },
+    {
       "venue_id": "v36",
       "title": "小田原 FⅠ 日刊スポーツ杯争奪戦（最終日）",
       "publish_group": "other",
