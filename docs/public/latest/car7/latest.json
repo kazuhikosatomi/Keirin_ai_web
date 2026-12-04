@@ -22,8 +22,8 @@
       "title": "川崎 FⅡ オッズパーク杯（2日目）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
+      "status": "ready",
+      "href": "./public/latest/car7/v34/index.html"
     },
     {
       "venue_id": "v38",
@@ -46,8 +46,8 @@
       "title": "松山 FⅡ スマパチ シャンフロ×ＷＴ杯（2日目）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
+      "status": "ready",
+      "href": "./public/latest/car7/v75/index.html"
     }
   ]
 }
