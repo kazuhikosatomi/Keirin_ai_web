@@ -18,6 +18,14 @@
       "href": "./public/latest/car7/v26/index.html"
     },
     {
+      "venue_id": "v34",
+      "title": "川崎 FⅡ オッズパーク杯（2日目）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v34/index.html"
+    },
+    {
       "venue_id": "v38",
       "title": "静岡 FⅡ 旨い！日本盛生原酒ボトル缶杯（最終日）",
       "publish_group": "other",
