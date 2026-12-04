@@ -2,6 +2,14 @@
   "date": "2026-12-04",
   "items": [
     {
+      "venue_id": "v38",
+      "title": "静岡 FⅡ 旨い！日本盛生原酒ボトル缶杯（最終日）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v38/index.html"
+    },
+    {
       "venue_id": "v74",
       "title": "高知 FⅡ 仲間と繋がるＴＩＰＳＴＡＲ杯（初日）",
       "publish_group": "other",
