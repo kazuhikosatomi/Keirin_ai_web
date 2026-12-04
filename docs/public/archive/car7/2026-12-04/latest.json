@@ -24,6 +24,14 @@
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v74/index.html"
+    },
+    {
+      "venue_id": "v75",
+      "title": "松山 FⅡ スマパチ シャンフロ×ＷＴ杯（2日目）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v75/index.html"
     }
   ]
 }
