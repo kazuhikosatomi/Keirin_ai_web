@@ -1,17 +1,9 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "venue_id": "v22",
-      "title": "前橋 FⅡ オッズＰＡＲＫでチケチャレ杯（最終日）",
-      "publish_group": "other",
-      "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v22/index.html"
-    },
-    {
       "venue_id": "v23",
-      "title": "取手 FⅡ 楽天Ｋドリームス杯（初日）",
+      "title": "取手 FⅡ 楽天Ｋドリームス杯（2日目）",
       "publish_group": "other",
       "time_type": "morning",
       "status": "ready",
@@ -19,23 +11,31 @@
     },
     {
       "venue_id": "v26",
-      "title": "西武園 FⅠ 東京スポーツ杯（2日目）",
+      "title": "西武園 FⅠ 東京スポーツ杯（最終日）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
       "href": "./public/latest/car7/v26/index.html"
     },
     {
-      "venue_id": "v34",
-      "title": "川崎 FⅡ オッズパーク杯（最終日）",
+      "venue_id": "v43",
+      "title": "岐阜 FⅡ 前検日コメならウィンチケット杯（初日）",
       "publish_group": "other",
       "time_type": "midnight",
       "status": "ready",
-      "href": "./public/latest/car7/v34/index.html"
+      "href": "./public/latest/car7/v43/index.html"
+    },
+    {
+      "venue_id": "v53",
+      "title": "奈良 FⅡ オッズＰＡＲＫでチケチャレ杯（初日）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v53/index.html"
     },
     {
       "venue_id": "v55",
-      "title": "和歌山 FⅠ テレ和歌杯スピチャンスカパー賞（初日）",
+      "title": "和歌山 FⅠ テレ和歌杯スピチャンスカパー賞（2日目）",
       "publish_group": "other",
       "time_type": "day",
       "status": "ready",
@@ -43,7 +43,7 @@
     },
     {
       "venue_id": "v61",
-      "title": "玉野 FⅡ 車券投票はネットケイリン杯（初日）",
+      "title": "玉野 FⅡ 車券投票はネットケイリン杯（2日目）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
@@ -51,19 +51,11 @@
     },
     {
       "venue_id": "v74",
-      "title": "高知 FⅡ 仲間と繋がるＴＩＰＳＴＡＲ杯（2日目）",
+      "title": "高知 FⅡ 仲間と繋がるＴＩＰＳＴＡＲ杯（最終日）",
       "publish_group": "other",
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v74/index.html"
-    },
-    {
-      "venue_id": "v75",
-      "title": "松山 FⅡ スマパチ シャンフロ×ＷＴ杯（最終日）",
-      "publish_group": "other",
-      "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
     }
   ]
 }
