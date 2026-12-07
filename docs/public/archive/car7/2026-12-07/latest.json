@@ -16,6 +16,14 @@
       "time_type": "day",
       "status": "ready",
       "href": "./public/latest/car7/v55/index.html"
+    },
+    {
+      "venue_id": "v61",
+      "title": "玉野 FⅡ 車券投票はネットケイリン杯（最終日）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v61/index.html"
     }
   ]
 }
