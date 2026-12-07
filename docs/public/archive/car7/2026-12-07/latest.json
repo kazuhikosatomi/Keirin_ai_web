@@ -8,6 +8,14 @@
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v23/index.html"
+    },
+    {
+      "venue_id": "v55",
+      "title": "和歌山 FⅠ テレ和歌杯スピチャンスカパー賞（最終日）",
+      "publish_group": "other",
+      "time_type": "day",
+      "status": "ready",
+      "href": "./public/latest/car7/v55/index.html"
     }
   ]
 }
