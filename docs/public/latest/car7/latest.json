@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
-      "venue_id": "v23",
-      "title": "取手 FⅡ 楽天Ｋドリームス杯（最終日）",
-      "publish_group": "other",
-      "time_type": "morning",
-      "status": "ready",
-      "href": "./public/latest/car7/v23/index.html"
-    },
-    {
-      "venue_id": "v43",
-      "title": "岐阜 FⅡ 前検日コメならウィンチケット杯（2日目）",
-      "publish_group": "other",
-      "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v43/index.html"
-    },
-    {
-      "venue_id": "v53",
-      "title": "奈良 FⅡ オッズＰＡＲＫでチケチャレ杯（2日目）",
-      "publish_group": "other",
-      "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v53/index.html"
-    },
-    {
-      "venue_id": "v55",
-      "title": "和歌山 FⅠ テレ和歌杯スピチャンスカパー賞（最終日）",
+      "venue_id": "v24",
+      "title": "宇都宮 FⅠ 日刊スポーツＮＥＷＳ杯（初日）",
       "publish_group": "other",
       "time_type": "day",
       "status": "ready",
-      "href": "./public/latest/car7/v55/index.html"
+      "href": "./public/latest/car7/v24/index.html"
     },
     {
-      "venue_id": "v61",
-      "title": "玉野 FⅡ 車券投票はネットケイリン杯（最終日）",
+      "venue_id": "v43",
+      "title": "岐阜 FⅡ 前検日コメならウィンチケット杯（最終日）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "waiting",
+      "message": "AI予想は後ほど公開予定"
+    },
+    {
+      "venue_id": "v47",
+      "title": "松阪 FⅡ モー太郎弁当杯 ＣＴＣ杯（初日）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
-      "href": "./public/latest/car7/v61/index.html"
+      "href": "./public/latest/car7/v47/index.html"
+    },
+    {
+      "venue_id": "v53",
+      "title": "奈良 FⅡ オッズＰＡＲＫでチケチャレ杯（最終日）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "waiting",
+      "message": "AI予想は後ほど公開予定"
+    },
+    {
+      "venue_id": "v63",
+      "title": "防府 FⅡ 山口新聞社杯（初日）",
+      "publish_group": "other",
+      "time_type": "morning",
+      "status": "ready",
+      "href": "./public/latest/car7/v63/index.html"
     },
     {
       "venue_id": "v81",
-      "title": "小倉 FⅠ スポーツ報知杯×ＨＰＣＪＣ（初日）",
+      "title": "小倉 FⅠ スポーツ報知杯×ＨＰＣＪＣ（2日目）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
