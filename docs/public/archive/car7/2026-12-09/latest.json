@@ -24,6 +24,14 @@
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v63/index.html"
+    },
+    {
+      "venue_id": "v81",
+      "title": "小倉 FⅠ スポーツ報知杯×ＨＰＣＪＣ（最終日）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v81/index.html"
     }
   ]
 }
