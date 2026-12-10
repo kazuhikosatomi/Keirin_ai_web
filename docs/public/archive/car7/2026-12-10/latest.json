@@ -10,6 +10,14 @@
       "href": "./public/latest/car7/v24/index.html"
     },
     {
+      "venue_id": "v31",
+      "title": "松戸 FⅠ スピードチャンネル・スカパー杯（初日）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v31/index.html"
+    },
+    {
       "venue_id": "v36",
       "title": "小田原 FⅡ 湘南ベルフットサル・神奈川新聞（初日）",
       "publish_group": "other",
