@@ -14,8 +14,8 @@
       "title": "西武園 FⅡ オッズＰＡＲＫでチケチャレ杯（最終日）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
+      "status": "ready",
+      "href": "./public/latest/car7/v26/index.html"
     },
     {
       "venue_id": "v31",
@@ -46,16 +46,16 @@
       "title": "豊橋 FⅡ ＷＩＮＴＩＣＫＥＴ杯（最終日）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
+      "status": "ready",
+      "href": "./public/latest/car7/v45/index.html"
     },
     {
       "venue_id": "v74",
       "title": "高知 FⅡ オッズＰＡＲＫでチケチャレ杯（最終日）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
+      "status": "ready",
+      "href": "./public/latest/car7/v74/index.html"
     }
   ]
 }
