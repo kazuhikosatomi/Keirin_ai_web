@@ -2,6 +2,14 @@
   "date": "2026-12-12",
   "items": [
     {
+      "venue_id": "v22",
+      "title": "前橋 FⅡ 関東プロスポーツ杯（2日目）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v22/index.html"
+    },
+    {
       "venue_id": "v36",
       "title": "小田原 FⅡ 湘南ベルフットサル・神奈川新聞（最終日）",
       "publish_group": "other",
