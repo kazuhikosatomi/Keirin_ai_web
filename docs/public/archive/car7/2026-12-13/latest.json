@@ -18,6 +18,14 @@
       "href": "./public/latest/car7/v28/index.html"
     },
     {
+      "venue_id": "v53",
+      "title": "奈良 FⅠ スピードチャンネル・スカパー杯（初日）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v53/index.html"
+    },
+    {
       "venue_id": "v62",
       "title": "広島 FⅠ Ｓ山陽Ｃ／スポニチ杯／ＣＴＣ杯（2日目）",
       "publish_group": "other",
