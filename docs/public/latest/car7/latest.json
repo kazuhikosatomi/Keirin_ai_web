@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
       "venue_id": "v28",
-      "title": "立川 FⅡ スポーツニッポン杯（2日目）",
+      "title": "立川 FⅡ スポーツニッポン杯（最終日）",
       "publish_group": "other",
       "time_type": "morning",
       "status": "ready",
@@ -11,7 +11,7 @@
     },
     {
       "venue_id": "v31",
-      "title": "松戸 FⅡ ベルハンマーカップ（初日）",
+      "title": "松戸 FⅡ ベルハンマーカップ（2日目）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
@@ -19,43 +19,51 @@
     },
     {
       "venue_id": "v36",
-      "title": "小田原 FⅠ Ｊ：ＣＯＭカップ争奪戦（初日）",
+      "title": "小田原 FⅠ Ｊ：ＣＯＭカップ争奪戦（2日目）",
       "publish_group": "other",
       "time_type": "day",
       "status": "ready",
       "href": "./public/latest/car7/v36/index.html"
     },
     {
-      "venue_id": "v38",
-      "title": "静岡 FⅡ オッズＰＡＲＫでチケチャレ杯（最終日）",
+      "venue_id": "v47",
+      "title": "松阪 FⅠ ＷＪＣ×ＨＰＣＪＣ霜ふりＷＴ杯（初日）",
+      "publish_group": "other",
+      "time_type": "day",
+      "status": "ready",
+      "href": "./public/latest/car7/v47/index.html"
+    },
+    {
+      "venue_id": "v48",
+      "title": "四日市 FⅡ 前検日コメならウィンチケット杯（初日）",
       "publish_group": "other",
       "time_type": "midnight",
       "status": "ready",
-      "href": "./public/latest/car7/v38/index.html"
+      "href": "./public/latest/car7/v48/index.html"
     },
     {
       "venue_id": "v53",
-      "title": "奈良 FⅠ スピードチャンネル・スカパー杯（2日目）",
+      "title": "奈良 FⅠ スピードチャンネル・スカパー杯（最終日）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
       "href": "./public/latest/car7/v53/index.html"
     },
     {
-      "venue_id": "v61",
-      "title": "玉野 FⅡ 前検日コメならウィンチケット杯（最終日）",
+      "venue_id": "v63",
+      "title": "防府 FⅡ スピードチャンネル・スカパー杯（初日）",
+      "publish_group": "other",
+      "time_type": "morning",
+      "status": "ready",
+      "href": "./public/latest/car7/v63/index.html"
+    },
+    {
+      "venue_id": "v81",
+      "title": "小倉 FⅡ オッズＰＡＲＫでチケチャレ杯（初日）",
       "publish_group": "other",
       "time_type": "midnight",
       "status": "ready",
-      "href": "./public/latest/car7/v61/index.html"
-    },
-    {
-      "venue_id": "v62",
-      "title": "広島 FⅠ Ｓ山陽Ｃ／スポニチ杯／ＣＴＣ杯（最終日）",
-      "publish_group": "other",
-      "time_type": "day",
-      "status": "ready",
-      "href": "./public/latest/car7/v62/index.html"
+      "href": "./public/latest/car7/v81/index.html"
     }
   ]
 }
