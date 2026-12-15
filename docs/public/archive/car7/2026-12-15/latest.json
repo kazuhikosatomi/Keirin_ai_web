@@ -10,6 +10,14 @@
       "href": "./public/latest/car7/v28/index.html"
     },
     {
+      "venue_id": "v31",
+      "title": "松戸 FⅡ ベルハンマーカップ（2日目）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v31/index.html"
+    },
+    {
       "venue_id": "v36",
       "title": "小田原 FⅠ Ｊ：ＣＯＭカップ争奪戦（2日目）",
       "publish_group": "other",
