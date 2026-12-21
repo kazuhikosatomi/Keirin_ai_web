@@ -1,41 +1,49 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
+      "venue_id": "v24",
+      "title": "宇都宮 FⅡ とちぎテレビ杯（初日）",
+      "publish_group": "other",
+      "time_type": "day",
+      "status": "ready",
+      "href": "./public/latest/car7/v24/index.html"
+    },
+    {
       "venue_id": "v42",
-      "title": "名古屋 FⅡ ウィンチケット杯・サンボルトＣ（初日）",
+      "title": "名古屋 FⅡ ウィンチケット杯・サンボルトＣ（2日目）",
       "publish_group": "other",
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v42/index.html"
     },
     {
-      "venue_id": "v45",
-      "title": "豊橋 FⅠ ２１プロモーション杯（最終日）",
-      "publish_group": "other",
-      "time_type": "day",
-      "status": "ready",
-      "href": "./public/latest/car7/v45/index.html"
-    },
-    {
       "venue_id": "v53",
-      "title": "奈良 FⅡ 前検日コメならウィンチケット杯（初日）",
+      "title": "奈良 FⅡ 前検日コメならウィンチケット杯（2日目）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v53/index.html"
+      "status": "waiting",
+      "message": "AI予想は後ほど公開予定"
     },
     {
       "venue_id": "v73",
-      "title": "小松島 FⅡ 競輪データならＢｅｔｉｍｏ杯（初日）",
+      "title": "小松島 FⅡ 競輪データならＢｅｔｉｍｏ杯（2日目）",
       "publish_group": "other",
       "time_type": "midnight",
+      "status": "waiting",
+      "message": "AI予想は後ほど公開予定"
+    },
+    {
+      "venue_id": "v84",
+      "title": "武雄 FⅡ Ｓ宮崎・門川・三股カップ（初日）",
+      "publish_group": "other",
+      "time_type": "night",
       "status": "ready",
-      "href": "./public/latest/car7/v73/index.html"
+      "href": "./public/latest/car7/v84/index.html"
     },
     {
       "venue_id": "v87",
-      "title": "熊本 FⅠ ６０周年九スポ＆ＮＩＰＰＯ杯（初日）",
+      "title": "熊本 FⅠ ６０周年九スポ＆ＮＩＰＰＯ杯（2日目）",
       "publish_group": "other",
       "time_type": "day",
       "status": "ready",
