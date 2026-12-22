@@ -18,6 +18,14 @@
       "href": "./public/latest/car7/v42/index.html"
     },
     {
+      "venue_id": "v73",
+      "title": "小松島 FⅡ 競輪データならＢｅｔｉｍｏ杯（2日目）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v73/index.html"
+    },
+    {
       "venue_id": "v84",
       "title": "武雄 FⅡ Ｓ宮崎・門川・三股カップ（初日）",
       "publish_group": "other",
