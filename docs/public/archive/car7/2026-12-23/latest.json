@@ -18,6 +18,14 @@
       "href": "./public/latest/car7/v42/index.html"
     },
     {
+      "venue_id": "v56",
+      "title": "岸和田 FⅠ 西日本Ｃスピチャン・スカパー杯（初日）",
+      "publish_group": "other",
+      "time_type": "day",
+      "status": "ready",
+      "href": "./public/latest/car7/v56/index.html"
+    },
+    {
       "venue_id": "v75",
       "title": "松山 FⅡ 仲間と繋がるＴＩＰＳＴＡＲ杯（初日）",
       "publish_group": "other",
