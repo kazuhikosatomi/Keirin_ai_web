@@ -18,6 +18,14 @@
       "href": "./public/latest/car7/v56/index.html"
     },
     {
+      "venue_id": "v61",
+      "title": "玉野 FⅠ 競輪データならＢｅｔｉｍｏ杯（2日目）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v61/index.html"
+    },
+    {
       "venue_id": "v75",
       "title": "松山 FⅡ 仲間と繋がるＴＩＰＳＴＡＲ杯（2日目）",
       "publish_group": "other",
