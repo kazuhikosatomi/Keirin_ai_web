@@ -56,6 +56,14 @@
       "time_type": "night",
       "status": "ready",
       "href": "./public/latest/car7/v84/index.html"
+    },
+    {
+      "venue_id": "v86",
+      "title": "別府 FⅡ オッズＰＡＲＫ超チケチャレ杯（初日）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v86/index.html"
     }
   ]
 }
