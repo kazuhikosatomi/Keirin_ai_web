@@ -14,8 +14,8 @@
       "title": "西武園 FⅡ 仲間と繋がるＴＩＰＳＴＡＲ杯（最終日）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
+      "status": "ready",
+      "href": "./public/latest/car7/v26/index.html"
     },
     {
       "venue_id": "v35",
@@ -46,8 +46,8 @@
       "title": "別府 FⅡ オッズＰＡＲＫ超チケチャレ杯（最終日）",
       "publish_group": "other",
       "time_type": "midnight",
-      "status": "waiting",
-      "message": "AI予想は後ほど公開予定"
+      "status": "ready",
+      "href": "./public/latest/car7/v86/index.html"
     }
   ]
 }
