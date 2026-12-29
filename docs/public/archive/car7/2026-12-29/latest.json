@@ -24,6 +24,14 @@
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v53/index.html"
+    },
+    {
+      "venue_id": "v84",
+      "title": "武雄 FⅠ オッズＰＡＲＫ超チケチャレ杯（2日目）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v84/index.html"
     }
   ]
 }
