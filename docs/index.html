@@ -1829,12 +1829,12 @@
       }
 
       if (title) {
-        title.textContent = '10/1 サイトリニューアルしました';
+        title.textContent = '2027.1.1 予想ロジックを変更しました';
       }
 
       if (message) {
         message.innerHTML =
-          '予想ロジックを変更し、レース予想に「<strong>AI1着率</strong>」「<strong>AI3連対率</strong>」などを追加しました。7車レースのAI予想も不定期で公開していきます。';
+          '予想のロジックを更に変更して、レース画面から「H確率(逃げ)」「AI1着率」「AI3連対率」を選択して見れるようになりました。';
       }
 
       try {
@@ -1905,6 +1905,26 @@
       const watchStatus = document.getElementById('today-car7-status');
 
       if (!watchCard || !otherCard) return;
+
+      // public02 car7 January rollout
+      const dateParts = new Intl.DateTimeFormat('sv-SE', {
+        timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).format(new Date());
+      if (['2027-01-01', '2027-01-02', '2027-01-03'].includes(dateParts)) {
+        const target = './public02/car7/' + dateParts + '/';
+        try {
+          const response = await fetch(target + 'index.html', {cache: 'no-store'});
+          const content = response.ok ? await response.text() : '';
+          if (content.includes('<title>' + dateParts + ' 7車予想</title>')
+              && /href="v[0-9]+\/index\.html"/.test(content)) {
+            otherCard.href = target;
+            otherCard.style.display = '';
+            return;
+          }
+        } catch (error) {
+          console.warn('public02 car7 is not available yet', error);
+        }
+      }
 
       try {
         const res = await fetch(
