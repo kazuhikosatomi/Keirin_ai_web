@@ -14,58 +14,58 @@
   "results": {
     "23": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 10,
+        "hits": 8,
+        "stake": 10000,
+        "returned": 4800
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 10,
+        "hits": 4,
+        "stake": 8600,
+        "returned": 7340
       }
     },
     "38": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 6,
+        "hits": 4,
+        "stake": 6000,
+        "returned": 5550
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 6,
+        "hits": 3,
+        "stake": 6500,
+        "returned": 1950
       }
     },
     "62": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 12,
+        "hits": 8,
+        "stake": 12000,
+        "returned": 8820
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 12,
+        "hits": 7,
+        "stake": 11500,
+        "returned": 15160
       }
     },
     "42": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 9,
+        "hits": 7,
+        "stake": 9000,
+        "returned": 4490
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 9,
+        "hits": 2,
+        "stake": 9300,
+        "returned": 1010
       }
     },
     "86": {
@@ -98,44 +98,44 @@
     },
     "56": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 10,
+        "hits": 7,
+        "stake": 10000,
+        "returned": 12570
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 10,
+        "hits": 4,
+        "stake": 10300,
+        "returned": 3900
       }
     },
     "35": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 7,
+        "hits": 4,
+        "stake": 7000,
+        "returned": 5930
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 7,
+        "hits": 2,
+        "stake": 6800,
+        "returned": 1140
       }
     },
     "61": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 9,
+        "hits": 5,
+        "stake": 9000,
+        "returned": 8290
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 9,
+        "hits": 6,
+        "stake": 10500,
+        "returned": 15350
       }
     }
   }
