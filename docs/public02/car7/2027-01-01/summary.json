@@ -1,0 +1,142 @@
+{
+  "date": "2027-01-01",
+  "venues": [
+    23,
+    35,
+    38,
+    42,
+    56,
+    61,
+    62,
+    75,
+    86
+  ],
+  "results": {
+    "23": {
+      "tickets": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      },
+      "formation": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      }
+    },
+    "38": {
+      "tickets": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      },
+      "formation": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      }
+    },
+    "62": {
+      "tickets": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      },
+      "formation": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      }
+    },
+    "42": {
+      "tickets": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      },
+      "formation": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      }
+    },
+    "86": {
+      "tickets": {
+        "settled": 7,
+        "hits": 3,
+        "stake": 7000,
+        "returned": 2810
+      },
+      "formation": {
+        "settled": 7,
+        "hits": 1,
+        "stake": 6900,
+        "returned": 1250
+      }
+    },
+    "75": {
+      "tickets": {
+        "settled": 7,
+        "hits": 4,
+        "stake": 7000,
+        "returned": 4440
+      },
+      "formation": {
+        "settled": 7,
+        "hits": 1,
+        "stake": 7000,
+        "returned": 1450
+      }
+    },
+    "56": {
+      "tickets": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      },
+      "formation": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      }
+    },
+    "35": {
+      "tickets": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      },
+      "formation": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      }
+    },
+    "61": {
+      "tickets": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      },
+      "formation": {
+        "settled": 0,
+        "hits": 0,
+        "stake": 0,
+        "returned": 0
+      }
+    }
+  }
+}
