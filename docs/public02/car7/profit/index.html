@@ -1,1 +1,45 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>7車 累積収支</title><style>body{font:16px system-ui;background:#f5f7fb;color:#172554;max-width:850px;margin:30px auto;padding:0 14px}section,li{background:white;border:1px solid #dde4ef;border-radius:10px;padding:12px;margin:8px 0}table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid #dde4ef;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}.scroll{overflow-x:auto}</style><main><nav><a href="../../../index.html">公開トップ</a></nav><h1>7車 累積収支</h1><p><a href="../archive/">予想アーカイブ</a> · 精算済みレースを集計</p><section><h2>買い目</h2><div class="scroll"><table><thead><tr><th>日付</th><th>精算R</th><th>的中R</th><th>購入</th><th>払戻</th><th>収支</th><th>回収率</th></tr></thead><tbody><tr><td>累積</td><td>14</td><td>7</td><td>14,000円</td><td>7,250円</td><td>-6,750円</td><td>51.8%</td></tr><tr><td><a href="../2027-01-01/">2027-01-01</a></td><td>14</td><td>7</td><td>14,000円</td><td>7,250円</td><td>-6,750円</td><td>51.8%</td></tr></tbody></table></div></section><section><h2>本線フォーメーション</h2><div class="scroll"><table><thead><tr><th>日付</th><th>精算R</th><th>的中R</th><th>購入</th><th>払戻</th><th>収支</th><th>回収率</th></tr></thead><tbody><tr><td>累積</td><td>14</td><td>2</td><td>13,900円</td><td>2,700円</td><td>-11,200円</td><td>19.4%</td></tr><tr><td><a href="../2027-01-01/">2027-01-01</a></td><td>14</td><td>2</td><td>13,900円</td><td>2,700円</td><td>-11,200円</td><td>19.4%</td></tr></tbody></table></div></section></main></html>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>7車 収支実績</title><style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#f8fafc;color:#111827;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Hiragino Sans",sans-serif;line-height:1.7}
+.page{width:min(1080px,calc(100% - 24px));margin:auto;padding:18px 0 48px}
+.hero{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#0f172a,#1e293b,#334155);color:white;border-radius:18px;padding:18px;box-shadow:0 14px 34px rgba(15,23,42,.12)}
+.icon{width:64px;height:64px;border-radius:16px;background:rgba(255,255,255,.14);padding:6px}
+h1{margin:0;font-size:1.8rem;line-height:1.2}
+.neo{font-family:"Brush Script MT","Segoe Script",cursive;color:#38bdf8;font-size:1.25em;font-style:italic}
+.sub{margin:4px 0 0;color:#cbd5e1;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.card{background:white;border:1px solid #e5e7eb;border-radius:16px;padding:14px;box-shadow:0 10px 24px rgba(15,23,42,.06)}
+.label{color:#64748b;font-size:.78rem;font-weight:900}
+.value{font-size:1.25rem;font-weight:900;margin-top:4px}
+.section{background:white;border:1px solid #e5e7eb;border-radius:16px;margin-top:14px;padding:16px;box-shadow:0 10px 24px rgba(15,23,42,.06)}
+h2{font-size:1.15rem;margin:0 0 12px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:820px}
+.daily-table{min-width:620px}
+.grade-table{min-width:760px}
+.best-hit-table{min-width:760px}
+th,td{padding:10px;border-bottom:1px solid #e5e7eb;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+.grade-table th,.grade-table td{text-align:right}
+.grade-table th:first-child,.grade-table td:first-child,.grade-table th:nth-child(2),.grade-table td:nth-child(2){text-align:left}
+.best-hit-table th,.best-hit-table td{text-align:right}
+.best-hit-table th:first-child,.best-hit-table td:first-child{text-align:left}
+.best-hit-table th:nth-child(3),.best-hit-table td:nth-child(3){text-align:left;white-space:nowrap}
+.best-hit-table th:nth-child(6),.best-hit-table td:nth-child(6){text-align:left;white-space:nowrap}
+.daily-table th,.daily-table td{text-align:right}
+.daily-table th:first-child,.daily-table td:first-child{text-align:left}
+.daily-table th:nth-child(2),.daily-table td:nth-child(2){text-align:right;font-weight:900}
+th{font-size:.8rem;color:#64748b}
+.total-row{background:#eff6ff;font-weight:900}
+.profit.plus{color:#dc2626;font-weight:900}
+.profit.minus{color:#2563eb;font-weight:900}
+.nav{margin:14px 0 0}
+.nav a{display:inline-block;color:#2563eb;font-weight:900;text-decoration:none}
+@media(max-width:760px){.hero{align-items:flex-start}.cards{grid-template-columns:repeat(2,1fr)}h1{font-size:1.45rem}.grade-table{min-width:760px}.grade-table th,.grade-table td{padding:9px 10px}.best-hit-table{min-width:760px}.best-hit-table th,.best-hit-table td{padding:9px 10px}.daily-table{min-width:620px}.daily-table th,.daily-table td{padding:9px 10px}}
+</style><style>.section .cards{margin:0 0 14px}.card .value{overflow-wrap:anywhere}</style></head><body><main class="page"><header class="hero">
+<img alt="競輪AIアタルくん" class="icon" src="../../../icon_512.png"/>
+<div>
+<h1>7車 収支実績</h1>
+<p class="sub">精算済みレースを集計</p>
+</div>
+</header><div class="nav"><a href="../../../index.html">← トップへ戻る</a>　<a href="../archive/">予想アーカイブ</a></div><section class="section"><h2>買い目</h2><div class="cards"><div class="card"><div class="label">精算レース</div><div class="value">14</div></div><div class="card"><div class="label">的中レース</div><div class="value">7</div></div><div class="card"><div class="label">収支</div><div class="value">-6,750円</div></div><div class="card"><div class="label">回収率</div><div class="value">51.8%</div></div></div><div class="table-wrap"><table class="daily-table"><thead><tr><th>日付</th><th>精算R</th><th>的中R</th><th>購入</th><th>払戻</th><th>収支</th><th>回収率</th></tr></thead><tbody><tr class="total-row"><td>累積</td><td>14</td><td>7</td><td>14,000円</td><td>7,250円</td><td>-6,750円</td><td>51.8%</td></tr><tr><td><a href="../2027-01-01/">2027-01-01</a></td><td>14</td><td>7</td><td>14,000円</td><td>7,250円</td><td>-6,750円</td><td>51.8%</td></tr></tbody></table></div></section><section class="section"><h2>本線フォーメーション</h2><div class="cards"><div class="card"><div class="label">精算レース</div><div class="value">14</div></div><div class="card"><div class="label">的中レース</div><div class="value">2</div></div><div class="card"><div class="label">収支</div><div class="value">-11,200円</div></div><div class="card"><div class="label">回収率</div><div class="value">19.4%</div></div></div><div class="table-wrap"><table class="daily-table"><thead><tr><th>日付</th><th>精算R</th><th>的中R</th><th>購入</th><th>払戻</th><th>収支</th><th>回収率</th></tr></thead><tbody><tr class="total-row"><td>累積</td><td>14</td><td>2</td><td>13,900円</td><td>2,700円</td><td>-11,200円</td><td>19.4%</td></tr><tr><td><a href="../2027-01-01/">2027-01-01</a></td><td>14</td><td>2</td><td>13,900円</td><td>2,700円</td><td>-11,200円</td><td>19.4%</td></tr></tbody></table></div></section></main></body></html>
