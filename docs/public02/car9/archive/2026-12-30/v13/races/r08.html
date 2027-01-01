@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>public02検証 | いわき平 8R</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+      background: #f5f7fb;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e40af);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px 14px 40px;
+    }
+
+    .nav {
+      margin-bottom: 16px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: #1d4ed8;
+      font-weight: 700;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+
+    .title {
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .arare {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .waiting {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .ready {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 8px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: center;
+    }
+
+    th {
+      background: #f1f5f9;
+    }
+    .confirmed-result {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: clamp(8px, 3vw, 22px);
+      margin-top: 12px;
+      align-items: start;
+    }
+    .confirmed-result section { min-width: 0; }
+    .confirmed-result h2 { font-size: .95rem; margin: 0 0 6px; }
+    .finish-list, .confirmed-payout { list-style: none; padding: 0; margin: 0; }
+    .race-info-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; }
+    .race-info-heading .title, .race-info-heading .badge { margin:0; }
+    .race-info-heading .badge { white-space:nowrap; }
+    .finish-list li { display:grid; grid-template-columns: minmax(1.8rem, auto) 24px minmax(0, 1fr); align-items:center; gap:4px; }
+    .finish-rank { font-size:.8rem; }
+    .finish-name { overflow-wrap:anywhere; line-height:1.3; }
+    @media (max-width: 380px) {
+      .finish-list li { padding-inline: 2px; }
+      .finish-name { font-size:.8rem; }
+    }
+    .finish-list li, .confirmed-payout dd { border-bottom: 1px solid #e5e7eb; padding: 5px 6px; font-size: .85rem; }
+    .confirmed-payout dt { background: #f1f5f9; padding: 4px 6px; font-weight: 700; font-size: .8rem; }
+    .confirmed-payout dd { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2px 8px; margin: 0; }
+    .confirmed-payout dd strong { white-space: nowrap; }
+  </style>
+</head>
+
+<body>
+<header><h1><span style="display:block;line-height:1.35">いわき平 GP 第8レース（特選韋）</span><span style="display:block;margin-top:6px;font-size:.95rem;line-height:1.35;color:#dbeafe;font-weight:800">ＫＥＩＲＩＮグランプリ２０２６（最終日）</span></h1></header>
+<main>
+<div class="nav"><a href="../index.html">← 一覧に戻る</a></div>
+<div class="card" style="padding:12px 14px"><div class="title" style="margin-bottom:8px">レース移動（いわき平）</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center">
+<a  href="./r01.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">1R</a><a  href="./r02.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">2R</a><a  href="./r03.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">3R</a><a  href="./r04.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">4R</a><a  href="./r05.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">5R</a><a  href="./r06.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">6R</a><a  href="./r07.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">7R</a><a aria-current="page" href="./r08.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#1d4ed8;color:#fff;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">8R</a><a  href="./r09.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">9R</a><a  href="./r10.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">10R</a><a  href="./r11.html" style="display:inline-block;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#1d4ed8;font-weight:800;font-size:.85rem;text-decoration:none;margin:0 4px 6px 0">11R</a>
+</div></div>
+
+<div class="card"><div class="race-info-heading"><div class="title">レース情報</div>
+<span class="badge waiting" style="background:#dcfce7;color:#166534">オッズ確定</span></div>
+<div class="ai-race-analysis" style="margin-top:10px;padding:10px 12px;border:1px solid rgba(148,163,184,.35);border-radius:10px;"><div style="font-weight:900;">AI荒れ指数　<span style="letter-spacing:2px;">★★★☆☆</span></div><div style="margin-top:10px;"><div style="margin-bottom:5px;font-size:0.88rem;font-weight:900;">AI3連単配当予測</div><div style="border:1px solid rgba(148,163,184,.35);border-radius:8px;overflow:hidden;background:rgba(248,250,252,.65);"><div style="display:grid;grid-template-columns:55% 45%;align-items:center;padding:5px 8px;border-bottom:1px solid rgba(148,163,184,.20);"><span style="font-size:0.82rem;font-weight:700;">～30倍</span><span style="font-size:0.95rem;text-align:left;padding-left:4px;font-weight:800;">27.0%</span></div><div style="display:grid;grid-template-columns:55% 45%;align-items:center;padding:5px 8px;border-bottom:1px solid rgba(148,163,184,.20);"><span style="font-size:0.82rem;font-weight:700;">30～100倍</span><span style="font-size:0.95rem;text-align:left;padding-left:4px;font-weight:800;">24.8%</span></div><div style="display:grid;grid-template-columns:55% 45%;align-items:center;padding:5px 8px;color:#ef4444;font-weight:900;border-bottom:1px solid rgba(148,163,184,.20);"><span style="font-size:0.82rem;font-weight:700;">100～300倍</span><span style="font-size:0.95rem;text-align:left;padding-left:4px;">32.7%</span></div><div style="display:grid;grid-template-columns:55% 45%;align-items:center;padding:5px 8px;border-bottom:1px solid rgba(148,163,184,.20);"><span style="font-size:0.82rem;font-weight:700;">300倍～</span><span style="font-size:0.95rem;text-align:left;padding-left:4px;font-weight:800;">15.6%</span></div></div></div></div>
+<p>発走予定：14:38　<span style="font-weight:700">オッズ更新：14:50</span></p>
+
+<div class="confirmed-result">
+<section aria-labelledby="finish-heading">
+<h2 id="finish-heading">確定着順</h2>
+<ol class="finish-list">
+
+
+
+<li><span class="finish-rank">1着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span><span class="finish-name">中野　慎詞</span></li>
+
+
+<li><span class="finish-rank">2着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span><span class="finish-name">川口　聖二</span></li>
+
+
+<li><span class="finish-rank">3着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span><span class="finish-name">伊東　翔貴</span></li>
+
+
+<li><span class="finish-rank">4着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#16a34a;color:#fff;border:1px solid #16a34a;font-weight:900;font-size:.8rem">6</span><span class="finish-name">門田　　凌</span></li>
+
+
+<li><span class="finish-rank">5着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#2563eb;color:#fff;border:1px solid #2563eb;font-weight:900;font-size:.8rem">4</span><span class="finish-name">堤　　　洋</span></li>
+
+
+<li><span class="finish-rank">6着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#db2777;color:#fff;border:1px solid #db2777;font-weight:900;font-size:.8rem">8</span><span class="finish-name">窪木　一茂</span></li>
+
+
+<li><span class="finish-rank">7着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#ea580c;color:#fff;border:1px solid #ea580c;font-weight:900;font-size:.8rem">7</span><span class="finish-name">柿澤　大貴</span></li>
+
+
+<li><span class="finish-rank">8着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span><span class="finish-name">貴志　修己</span></li>
+
+
+<li><span class="finish-rank">9着</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#fff;color:#111827;border:1px solid #d1d5db;font-weight:900;font-size:.8rem">1</span><span class="finish-name">山下　　渡</span></li>
+
+
+</ol>
+</section>
+<section aria-labelledby="payout-heading">
+<h2 id="payout-heading">確定払戻</h2>
+<dl class="confirmed-payout">
+
+<dt>2車単</dt>
+
+
+<dd><span>5-3</span><strong>520円</strong></dd>
+
+
+<dt>3連単</dt>
+
+
+<dd><span>5-3-2</span><strong>2,310円</strong></dd>
+
+
+<dt>3連複</dt>
+
+
+<dd><span>2-3-5</span><strong>560円</strong></dd>
+
+
+</dl>
+</section>
+</div>
+
+</div>
+
+<div class="card"><div class="title">選手成績（9車・過去1年）</div><div style="overflow-x:auto">
+<table><thead><tr><th style="white-space:nowrap">No</th><th style="white-space:nowrap;min-width:92px">氏名</th><th style="white-space:nowrap;min-width:32px">府県</th><th style="white-space:nowrap;min-width:40px">班級</th><th style="white-space:nowrap;min-width:34px">年齢</th><th style="white-space:nowrap;min-width:32px">期</th><th style="white-space:nowrap;min-width:48px">得点</th><th style="white-space:nowrap">出走</th><th style="white-space:nowrap">S</th><th style="white-space:nowrap">B</th><th style="white-space:nowrap;padding-left:14px">逃</th><th style="white-space:nowrap">捲</th><th style="white-space:nowrap">差</th><th style="white-space:nowrap">マ</th><th style="white-space:nowrap;padding-left:14px">1着</th><th style="white-space:nowrap">2着</th><th style="white-space:nowrap">3着</th><th style="white-space:nowrap">外</th><th style="white-space:nowrap;padding-left:14px">1率</th><th style="white-space:nowrap">2率</th><th style="white-space:nowrap">3率</th><th style="white-space:nowrap;padding-left:18px">AI1着率</th><th style="white-space:nowrap">AI3連対率</th></tr></thead>
+<tbody><tr style="background:#ffffff;color:#111827"><td style="white-space:nowrap">1</td><td style="white-space:nowrap;min-width:92px">山下　　渡</td><td style="white-space:nowrap;min-width:32px">茨城</td><td style="white-space:nowrap;min-width:40px">Ｓ１</td><td style="white-space:nowrap;min-width:34px">43</td><td style="white-space:nowrap;min-width:32px">91</td><td style="white-space:nowrap;min-width:48px">101.11</td><td style="white-space:nowrap">27</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">0</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">5</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap;padding-left:14px">2</td><td style="white-space:nowrap">4</td><td style="white-space:nowrap">4</td><td style="white-space:nowrap">17</td><td style="white-space:nowrap;padding-left:14px">7.4%</td><td style="white-space:nowrap">14.8%</td><td style="white-space:nowrap">14.8%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">2.6%</td><td style="white-space:nowrap;font-weight:600">18.0%</td></tr><tr style="background:#e5e7eb;color:#111827"><td style="white-space:nowrap">2</td><td style="white-space:nowrap;min-width:92px">伊東　翔貴</td><td style="white-space:nowrap;min-width:32px">福島</td><td style="white-space:nowrap;min-width:40px">Ｓ２</td><td style="white-space:nowrap;min-width:34px">36</td><td style="white-space:nowrap;min-width:32px">100</td><td style="white-space:nowrap;min-width:48px">100.79</td><td style="white-space:nowrap">36</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap;padding-left:14px">1</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">5</td><td style="white-space:nowrap">2</td><td style="white-space:nowrap;padding-left:14px">4</td><td style="white-space:nowrap">5</td><td style="white-space:nowrap">4</td><td style="white-space:nowrap">23</td><td style="white-space:nowrap;padding-left:14px">11.1%</td><td style="white-space:nowrap">13.9%</td><td style="white-space:nowrap">11.1%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">19.1%</td><td style="white-space:nowrap;font-weight:600">41.1%</td></tr><tr style="background:#fee2e2;color:#111827"><td style="white-space:nowrap">3</td><td style="white-space:nowrap;min-width:92px">川口　聖二</td><td style="white-space:nowrap;min-width:32px">岐阜</td><td style="white-space:nowrap;min-width:40px">Ｓ１</td><td style="white-space:nowrap;min-width:34px">33</td><td style="white-space:nowrap;min-width:32px">103</td><td style="white-space:nowrap;min-width:48px">106.39</td><td style="white-space:nowrap">33</td><td style="white-space:nowrap">9</td><td style="white-space:nowrap">2</td><td style="white-space:nowrap;padding-left:14px">0</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">4</td><td style="white-space:nowrap">5</td><td style="white-space:nowrap;padding-left:14px">4</td><td style="white-space:nowrap">6</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap">20</td><td style="white-space:nowrap;padding-left:14px">12.1%</td><td style="white-space:nowrap">18.2%</td><td style="white-space:nowrap">9.1%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">30.9%</td><td style="white-space:nowrap;font-weight:600">58.9%</td></tr><tr style="background:#dbeafe;color:#111827"><td style="white-space:nowrap">4</td><td style="white-space:nowrap;min-width:92px">堤　　　洋</td><td style="white-space:nowrap;min-width:32px">徳島</td><td style="white-space:nowrap;min-width:40px">Ｓ１</td><td style="white-space:nowrap;min-width:34px">51</td><td style="white-space:nowrap;min-width:32px">75</td><td style="white-space:nowrap;min-width:48px">100.50</td><td style="white-space:nowrap">25</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">0</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">2</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap;padding-left:14px">1</td><td style="white-space:nowrap">4</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap">17</td><td style="white-space:nowrap;padding-left:14px">4.0%</td><td style="white-space:nowrap">16.0%</td><td style="white-space:nowrap">12.0%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">1.5%</td><td style="white-space:nowrap;font-weight:600">21.8%</td></tr><tr style="background:#fef9c3;color:#111827"><td style="white-space:nowrap">5</td><td style="white-space:nowrap;min-width:92px">中野　慎詞</td><td style="white-space:nowrap;min-width:32px">岩手</td><td style="white-space:nowrap;min-width:40px">Ｓ１</td><td style="white-space:nowrap;min-width:34px">27</td><td style="white-space:nowrap;min-width:32px">121</td><td style="white-space:nowrap;min-width:48px">111.19</td><td style="white-space:nowrap">41</td><td style="white-space:nowrap">7</td><td style="white-space:nowrap">29</td><td style="white-space:nowrap;padding-left:14px">16</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">5</td><td style="white-space:nowrap">12</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap">21</td><td style="white-space:nowrap;padding-left:14px">12.2%</td><td style="white-space:nowrap">29.3%</td><td style="white-space:nowrap">7.3%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">27.1%</td><td style="white-space:nowrap;font-weight:600">57.0%</td></tr><tr style="background:#dcfce7;color:#111827"><td style="white-space:nowrap">6</td><td style="white-space:nowrap;min-width:92px">門田　　凌</td><td style="white-space:nowrap;min-width:32px">愛媛</td><td style="white-space:nowrap;min-width:40px">Ｓ２</td><td style="white-space:nowrap;min-width:34px">32</td><td style="white-space:nowrap;min-width:32px">111</td><td style="white-space:nowrap;min-width:48px">97.73</td><td style="white-space:nowrap">12</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">0</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">1</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">10</td><td style="white-space:nowrap;padding-left:14px">8.3%</td><td style="white-space:nowrap">0.0%</td><td style="white-space:nowrap">8.3%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">2.3%</td><td style="white-space:nowrap;font-weight:600">17.8%</td></tr><tr style="background:#ffedd5;color:#111827"><td style="white-space:nowrap">7</td><td style="white-space:nowrap;min-width:92px">柿澤　大貴</td><td style="white-space:nowrap;min-width:32px">長野</td><td style="white-space:nowrap;min-width:40px">Ｓ２</td><td style="white-space:nowrap;min-width:34px">37</td><td style="white-space:nowrap;min-width:32px">97</td><td style="white-space:nowrap;min-width:48px">103.79</td><td style="white-space:nowrap">40</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">0</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">6</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap;padding-left:14px">5</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap">7</td><td style="white-space:nowrap">25</td><td style="white-space:nowrap;padding-left:14px">12.5%</td><td style="white-space:nowrap">7.5%</td><td style="white-space:nowrap">17.5%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">4.8%</td><td style="white-space:nowrap;font-weight:600">22.7%</td></tr><tr style="background:#fce7f3;color:#111827"><td style="white-space:nowrap">8</td><td style="white-space:nowrap;min-width:92px">窪木　一茂</td><td style="white-space:nowrap;min-width:32px">福島</td><td style="white-space:nowrap;min-width:40px">Ｓ２</td><td style="white-space:nowrap;min-width:34px">37</td><td style="white-space:nowrap;min-width:32px">119</td><td style="white-space:nowrap;min-width:48px">98.00</td><td style="white-space:nowrap">17</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">0</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap">4</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">3</td><td style="white-space:nowrap">1</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap">10</td><td style="white-space:nowrap;padding-left:14px">17.6%</td><td style="white-space:nowrap">5.9%</td><td style="white-space:nowrap">17.6%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">1.6%</td><td style="white-space:nowrap;font-weight:600">19.4%</td></tr><tr style="background:#ede9fe;color:#111827"><td style="white-space:nowrap">9</td><td style="white-space:nowrap;min-width:92px">貴志　修己</td><td style="white-space:nowrap;min-width:32px">和歌</td><td style="white-space:nowrap;min-width:40px">Ｓ２</td><td style="white-space:nowrap;min-width:34px">30</td><td style="white-space:nowrap;min-width:32px">117</td><td style="white-space:nowrap;min-width:48px">102.70</td><td style="white-space:nowrap">40</td><td style="white-space:nowrap">3</td><td style="white-space:nowrap">11</td><td style="white-space:nowrap;padding-left:14px">4</td><td style="white-space:nowrap">2</td><td style="white-space:nowrap">2</td><td style="white-space:nowrap">0</td><td style="white-space:nowrap;padding-left:14px">3</td><td style="white-space:nowrap">5</td><td style="white-space:nowrap">6</td><td style="white-space:nowrap">26</td><td style="white-space:nowrap;padding-left:14px">7.5%</td><td style="white-space:nowrap">12.5%</td><td style="white-space:nowrap">15.0%</td><td style="white-space:nowrap;padding-left:18px;font-weight:600">10.1%</td><td style="white-space:nowrap;font-weight:600">43.3%</td></tr></tbody></table></div></div>
+<div class="card"><div class="title">並び予想</div>
+<div style="display:flex;flex-wrap:nowrap;align-items:flex-start;overflow-x:auto;white-space:nowrap"><strong style="margin-right:6px">←</strong>
+<span style="display:inline-flex;gap:2px;margin:0 12px 6px 0">
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#2563eb;color:#fff;border:1px solid #2563eb;font-weight:900;font-size:.8rem">4</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#16a34a;color:#fff;border:1px solid #16a34a;font-weight:900;font-size:.8rem">6</span></span><span style="display:inline-flex;gap:2px;margin:0 12px 6px 0">
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#fff;color:#111827;border:1px solid #d1d5db;font-weight:900;font-size:.8rem">1</span></span><span style="display:inline-flex;gap:2px;margin:0 12px 6px 0">
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#db2777;color:#fff;border:1px solid #db2777;font-weight:900;font-size:.8rem">8</span></span><span style="display:inline-flex;gap:2px;margin:0 12px 6px 0">
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#ea580c;color:#fff;border:1px solid #ea580c;font-weight:900;font-size:.8rem">7</span></span></div>
+<div style="margin-top:14px;border-top:1px solid #e5e7eb;padding-top:12px"><div style="font-weight:900;color:#1e3a8a;margin-bottom:8px">ライン情報</div>
+<div style="overflow-x:auto"><table style="font-size:.82rem;min-width:760px"><thead><tr>
+<th>ライン</th><th>連携出走<br><small>過去1年</small></th><th>1-2着</th><th>2-1着</th><th>ライン決着</th><th>AIライン勝率</th><th>3連対<br>期待人数</th><th>3連対率<br>ライン平均</th>
+</tr></thead><tbody><tr><td>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#2563eb;color:#fff;border:1px solid #2563eb;font-weight:900;font-size:.8rem">4</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#16a34a;color:#fff;border:1px solid #16a34a;font-weight:900;font-size:.8rem">6</span></td><td style="white-space:nowrap">0回</td><td style="white-space:nowrap">0回</td><td style="white-space:nowrap">0回</td><td style="white-space:nowrap">0.0%</td><td style="white-space:nowrap">44.8%</td><td style="white-space:nowrap">1.42人</td><td style="white-space:nowrap">35.4%</td></tr><tr><td>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#fff;color:#111827;border:1px solid #d1d5db;font-weight:900;font-size:.8rem">1</span></td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">2.6%</td><td style="white-space:nowrap">0.18人</td><td style="white-space:nowrap">18.0%</td></tr><tr><td>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#db2777;color:#fff;border:1px solid #db2777;font-weight:900;font-size:.8rem">8</span></td><td style="white-space:nowrap">0回</td><td style="white-space:nowrap">0回</td><td style="white-space:nowrap">0回</td><td style="white-space:nowrap">0.0%</td><td style="white-space:nowrap">47.8%</td><td style="white-space:nowrap">1.18人</td><td style="white-space:nowrap">39.2%</td></tr><tr><td>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#ea580c;color:#fff;border:1px solid #ea580c;font-weight:900;font-size:.8rem">7</span></td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">―</td><td style="white-space:nowrap">4.8%</td><td style="white-space:nowrap">0.23人</td><td style="white-space:nowrap">22.7%</td></tr></tbody></table></div></div></div>
+
+<div class="card odds-card"><div class="title">オッズ人気上位</div>
+<div role="tablist" aria-label="人気オッズの券種" class="formation-tabs">
+<button type="button" role="tab" id="odds-tab-1" aria-controls="odds-panel-1" aria-selected="true" tabindex="0">2車単</button><button type="button" role="tab" id="odds-tab-2" aria-controls="odds-panel-2" aria-selected="false" tabindex="-1">3連単</button><button type="button" role="tab" id="odds-tab-3" aria-controls="odds-panel-3" aria-selected="false" tabindex="-1">3連複</button>
+</div>
+
+<div role="tabpanel" id="odds-panel-1" aria-labelledby="odds-tab-1" tabindex="0">
+<table aria-label="2車単のオッズ人気上位" style="font-size:.9rem"><tbody><tr><td style="font-weight:900;color:#475569;width:42px">1位</td><td style="font-weight:900">5-2</td><td style="font-weight:900;color:#b45309">3.6</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">2位</td><td style="font-weight:900">5-3</td><td style="font-weight:900;color:#b45309">5.2</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">3位</td><td style="font-weight:900">2-5</td><td style="font-weight:900;color:#b45309">7.2</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">4位</td><td style="font-weight:900">3-5</td><td style="font-weight:900;color:#b45309">14.5</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">5位</td><td style="font-weight:900">5-7</td><td style="font-weight:900;color:#b45309">17.6</td></tr></tbody></table>
+</div>
+
+<div role="tabpanel" id="odds-panel-2" aria-labelledby="odds-tab-2" tabindex="0" hidden>
+<table aria-label="3連単のオッズ人気上位" style="font-size:.9rem"><tbody><tr><td style="font-weight:900;color:#475569;width:42px">1位</td><td style="font-weight:900">5-2-8</td><td style="font-weight:900;color:#b45309">10.8</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">2位</td><td style="font-weight:900">5-2-3</td><td style="font-weight:900;color:#b45309">12.3</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">3位</td><td style="font-weight:900">2-5-8</td><td style="font-weight:900;color:#b45309">16.3</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">4位</td><td style="font-weight:900">5-3-4</td><td style="font-weight:900;color:#b45309">19.0</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">5位</td><td style="font-weight:900">5-3-9</td><td style="font-weight:900;color:#b45309">20.1</td></tr></tbody></table>
+</div>
+
+<div role="tabpanel" id="odds-panel-3" aria-labelledby="odds-tab-3" tabindex="0" hidden>
+<table aria-label="3連複のオッズ人気上位" style="font-size:.9rem"><tbody><tr><td style="font-weight:900;color:#475569;width:42px">1位</td><td style="font-weight:900">2-5-8</td><td style="font-weight:900;color:#b45309">5.1</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">2位</td><td style="font-weight:900">2-3-5</td><td style="font-weight:900;color:#b45309">5.6</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">3位</td><td style="font-weight:900">3-5-9</td><td style="font-weight:900;color:#b45309">9.5</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">4位</td><td style="font-weight:900">2-5-7</td><td style="font-weight:900;color:#b45309">13.5</td></tr><tr><td style="font-weight:900;color:#475569;width:42px">5位</td><td style="font-weight:900">3-4-5</td><td style="font-weight:900;color:#b45309">13.7</td></tr></tbody></table>
+</div>
+
+</div>
+
+
+
+
+<div class="card probability-card"><div class="title">選手別の予測確率</div>
+<div role="tablist" aria-label="予測確率の種類" class="formation-tabs">
+<button type="button" role="tab" id="probability-tab-1" aria-controls="probability-panel-1" aria-selected="true" tabindex="0">H取得予想</button><button type="button" role="tab" id="probability-tab-2" aria-controls="probability-panel-2" aria-selected="false" tabindex="-1">AI1着率</button><button type="button" role="tab" id="probability-tab-3" aria-controls="probability-panel-3" aria-selected="false" tabindex="-1">AI3連対率</button>
+</div>
+
+<div role="tabpanel" id="probability-panel-1" aria-labelledby="probability-tab-1" tabindex="0">
+<div style="display:grid;gap:8px;margin-top:12px">
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span> <span style="font-size:.84rem">中野　慎詞</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:55.304264%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">55.3%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span> <span style="font-size:.84rem">貴志　修己</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:43.908336%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">43.9%</strong>
+</div>
+
+</div>
+</div>
+
+<div role="tabpanel" id="probability-panel-2" aria-labelledby="probability-tab-2" tabindex="0" hidden>
+<div style="display:grid;gap:8px;margin-top:12px">
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span> <span style="font-size:.84rem">川口　聖二</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:30.874377%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">30.9%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span> <span style="font-size:.84rem">中野　慎詞</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:27.085729%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">27.1%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span> <span style="font-size:.84rem">伊東　翔貴</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:19.083224%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">19.1%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span> <span style="font-size:.84rem">貴志　修己</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:10.104983%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">10.1%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#ea580c;color:#fff;border:1px solid #ea580c;font-weight:900;font-size:.8rem">7</span> <span style="font-size:.84rem">柿澤　大貴</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:4.776945%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">4.8%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#fff;color:#111827;border:1px solid #d1d5db;font-weight:900;font-size:.8rem">1</span> <span style="font-size:.84rem">山下　　渡</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:2.624573%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">2.6%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#16a34a;color:#fff;border:1px solid #16a34a;font-weight:900;font-size:.8rem">6</span> <span style="font-size:.84rem">門田　　凌</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:2.290338%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">2.3%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#db2777;color:#fff;border:1px solid #db2777;font-weight:900;font-size:.8rem">8</span> <span style="font-size:.84rem">窪木　一茂</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:1.642086%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">1.6%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#2563eb;color:#fff;border:1px solid #2563eb;font-weight:900;font-size:.8rem">4</span> <span style="font-size:.84rem">堤　　　洋</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:1.517745%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">1.5%</strong>
+</div>
+
+</div>
+</div>
+
+<div role="tabpanel" id="probability-panel-3" aria-labelledby="probability-tab-3" tabindex="0" hidden>
+<div style="display:grid;gap:8px;margin-top:12px">
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span> <span style="font-size:.84rem">川口　聖二</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:58.872119%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">58.9%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span> <span style="font-size:.84rem">中野　慎詞</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:57.001529%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">57.0%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span> <span style="font-size:.84rem">貴志　修己</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:43.290109%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">43.3%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span> <span style="font-size:.84rem">伊東　翔貴</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:41.135500%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">41.1%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#ea580c;color:#fff;border:1px solid #ea580c;font-weight:900;font-size:.8rem">7</span> <span style="font-size:.84rem">柿澤　大貴</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:22.677900%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">22.7%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#2563eb;color:#fff;border:1px solid #2563eb;font-weight:900;font-size:.8rem">4</span> <span style="font-size:.84rem">堤　　　洋</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:21.786505%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">21.8%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#db2777;color:#fff;border:1px solid #db2777;font-weight:900;font-size:.8rem">8</span> <span style="font-size:.84rem">窪木　一茂</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:19.419726%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">19.4%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#fff;color:#111827;border:1px solid #d1d5db;font-weight:900;font-size:.8rem">1</span> <span style="font-size:.84rem">山下　　渡</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:17.990570%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">18.0%</strong>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(100px, 1fr) minmax(56px, 3fr) 52px;gap:8px;align-items:center">
+<div>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#16a34a;color:#fff;border:1px solid #16a34a;font-weight:900;font-size:.8rem">6</span> <span style="font-size:.84rem">門田　　凌</span></div>
+<div aria-hidden="true" style="height:12px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+<div style="height:100%;width:17.826041%;background:#1d4ed8"></div></div>
+<strong style="text-align:right;font-variant-numeric:tabular-nums">17.8%</strong>
+</div>
+
+</div>
+</div>
+
+</div>
+
+
+<div class="card"><div class="title">3連単 本線フォーメーション</div>
+<div style="display:grid;gap:6px">
+
+<div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap"><strong style="min-width:2.4em">1着</strong>
+
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span>
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span>
+
+
+
+
+
+<span class="formation-hit-car" aria-label="1着の的中車番 5番" style="display:inline-flex;padding:2px;border:2px solid #b45309;border-radius:7px;background:#fef3c7;box-shadow:0 0 0 2px #fde68a">
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span></span>
+</div>
+
+<div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap"><strong style="min-width:2.4em">2着</strong>
+
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span>
+
+
+
+
+
+<span class="formation-hit-car" aria-label="2着の的中車番 3番" style="display:inline-flex;padding:2px;border:2px solid #b45309;border-radius:7px;background:#fef3c7;box-shadow:0 0 0 2px #fde68a">
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span></span>
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span>
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span>
+</div>
+
+<div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap"><strong style="min-width:2.4em">3着</strong>
+
+
+
+
+
+
+<span class="formation-hit-car" aria-label="3着の的中車番 2番" style="display:inline-flex;padding:2px;border:2px solid #b45309;border-radius:7px;background:#fef3c7;box-shadow:0 0 0 2px #fde68a">
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#222222;color:#fff;border:1px solid #222222;font-weight:900;font-size:.8rem">2</span></span>
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#dc2626;color:#fff;border:1px solid #dc2626;font-weight:900;font-size:.8rem">3</span>
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#facc15;color:#111827;border:1px solid #facc15;font-weight:900;font-size:.8rem">5</span>
+
+
+
+
+
+
+<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:4px;background:#7c3aed;color:#fff;border:1px solid #7c3aed;font-weight:900;font-size:.8rem">9</span>
+</div>
+
+</div>
+<div style="margin-top:10px;display:flex;align-items:baseline;flex-wrap:wrap;gap:12px"><strong style="font-size:1.1rem">18点</strong><small style="color:#475569">合計確率 17.16%</small></div>
+
+<p class="formation-result" style="margin:10px 0 0;padding:8px 10px;border-radius:8px;background:#fef3c7;">
+<strong style="color:#92400e">🎯 本線的中</strong> 5-3-2 2,310円
+
+</p>
+
+</div>
+
+<div class="card"><div class="title">AI予想の買い目</div>
+<table><thead><tr><th>買い目</th><th>確率</th><th>オッズ</th></tr></thead><tbody>
+
+
+
+<tr><td colspan="3" style="background:#eef2ff; color:#1e3a8a; font-weight:800; text-align:left;">
+2車単<span style="display:inline-block; margin-left:10px; color:#b45309; font-weight:900;">5-3　520円　🎯</span>
+</td></tr>
+
+
+<tr><td>3-9</td><td>14.46%</td><td>23.3</td></tr>
+
+
+<tr><td>5-2</td><td>9.18%</td><td>3.6</td></tr>
+
+
+<tr style="background:#fef3c7; color:#92400e; font-weight:900;"><td>5-3</td><td>7.91%</td><td>5.2</td></tr>
+
+
+<tr><td>2-5</td><td>7.54%</td><td>7.2</td></tr>
+
+
+<tr><td>3-5</td><td>4.53%</td><td>14.5</td></tr>
+
+
+
+
+<tr><td colspan="3" style="background:#eef2ff; color:#1e3a8a; font-weight:800; text-align:left;">
+3連単<span style="display:inline-block; margin-left:10px; color:#b45309; font-weight:900;">5-3-2　2,310円　🎯</span>
+</td></tr>
+
+
+<tr><td>3-9-4</td><td>4.43%</td><td>88.8</td></tr>
+
+
+<tr><td>3-9-6</td><td>4.11%</td><td>309.4</td></tr>
+
+
+<tr><td>2-5-8</td><td>3.96%</td><td>16.3</td></tr>
+
+
+<tr><td>5-2-8</td><td>3.63%</td><td>10.8</td></tr>
+
+
+<tr><td>5-3-9</td><td>2.23%</td><td>20.1</td></tr>
+
+
+<tr><td>3-9-5</td><td>2.07%</td><td>76.2</td></tr>
+
+
+<tr style="background:#fef3c7; color:#92400e; font-weight:900;"><td>5-3-2</td><td>1.76%</td><td>23.1</td></tr>
+
+
+<tr><td>3-9-7</td><td>1.52%</td><td>191.5</td></tr>
+
+
+<tr><td>2-8-5</td><td>1.36%</td><td>49.6</td></tr>
+
+
+<tr><td>3-4-9</td><td>1.29%</td><td>149.6</td></tr>
+
+
+
+
+<tr><td colspan="3" style="background:#eef2ff; color:#1e3a8a; font-weight:800; text-align:left;">
+3連複<span style="display:inline-block; margin-left:10px; color:#b45309; font-weight:900;">2-3-5　560円　🎯</span>
+</td></tr>
+
+
+<tr><td>2-5-8</td><td>10.15%</td><td>5.1</td></tr>
+
+
+<tr><td>3-5-9</td><td>7.69%</td><td>9.5</td></tr>
+
+
+<tr><td>3-4-9</td><td>7.52%</td><td>43.1</td></tr>
+
+
+<tr><td>3-6-9</td><td>6.56%</td><td>88.8</td></tr>
+
+
+<tr style="background:#fef3c7; color:#92400e; font-weight:900;"><td>2-3-5</td><td>6.19%</td><td>5.6</td></tr>
+
+</tbody></table></div>
+
+<div class="card"><div class="title">このレースの買い目収支</div>
+<div style="overflow-x:auto"><table><thead><tr><th>対象</th><th>購入</th><th>払戻</th><th>収支</th><th>回収率</th></tr></thead><tbody>
+
+<tr><td>AI予想の買い目</td><td>2,000円</td><td>3,390円</td><td>+1,390円</td><td>169.5%</td></tr>
+
+<tr><td>本線フォーメーション</td><td>1,800円</td><td>2,310円</td><td>+510円</td><td>128.3%</td></tr>
+
+</tbody></table></div></div>
+
+
+<style>
+.formation-tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid #dbeafe;padding-bottom:6px}
+.formation-tabs button{font:inherit;font-size:.85rem;font-weight:800;border:1px solid #dbeafe;border-radius:6px;background:#f8fafc;color:#1e3a8a;padding:6px 9px;cursor:pointer}
+.formation-tabs button[aria-selected="true"]{background:#1d4ed8;border-color:#1d4ed8;color:#fff}
+</style>
+<script>
+for (const list of document.querySelectorAll('.formation-tabs')) {
+  const tabs = [...list.querySelectorAll('[role="tab"]')];
+  function select(index, focus) {
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = i !== index;
+    });
+    if (focus) tabs[index].focus();
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(i, false));
+    tab.addEventListener('keydown', event => {
+      const next = {ArrowLeft: (i + tabs.length - 1) % tabs.length,
+                    ArrowRight: (i + 1) % tabs.length, Home: 0, End: tabs.length - 1}[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      select(next, true);
+    });
+  });
+}
+</script>
+</main></body></html>
