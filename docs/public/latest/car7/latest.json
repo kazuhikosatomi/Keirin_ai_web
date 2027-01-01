@@ -1,57 +1,49 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
       "venue_id": "v23",
-      "title": "取手 FⅠ サテライト水戸Ｃ・スポニチ杯（初日）",
+      "title": "取手 FⅠ サテライト水戸Ｃ・スポニチ杯（2日目）",
       "publish_group": "other",
       "time_type": "day",
       "status": "ready",
       "href": "./public/latest/car7/v23/index.html"
     },
     {
-      "venue_id": "v35",
-      "title": "平塚 FⅡ ＭＮＦ前検コメならウィンチケ杯（最終日）",
-      "publish_group": "other",
-      "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v35/index.html"
-    },
-    {
       "venue_id": "v38",
-      "title": "静岡 FⅠ ＣＴＣ杯（2日目）",
+      "title": "静岡 FⅠ ＣＴＣ杯（最終日）",
       "publish_group": "other",
       "time_type": "day",
       "status": "ready",
       "href": "./public/latest/car7/v38/index.html"
     },
     {
-      "venue_id": "v42",
-      "title": "名古屋 FⅠ スポニチＳ岡崎ＣＢｅｔｉｍｏ杯（最終日）",
+      "venue_id": "v44",
+      "title": "大垣 FⅡ Ｋドリームス杯サテライト姫路賞（初日）",
       "publish_group": "other",
-      "time_type": "night",
+      "time_type": "midnight",
       "status": "ready",
-      "href": "./public/latest/car7/v42/index.html"
+      "href": "./public/latest/car7/v44/index.html"
+    },
+    {
+      "venue_id": "v53",
+      "title": "奈良 FⅡ 競輪データならＢｅｔｉｍｏ杯（初日）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v53/index.html"
     },
     {
       "venue_id": "v56",
-      "title": "岸和田 FⅠ ニッカン・コム杯ＳＤ賞（2日目）",
+      "title": "岸和田 FⅠ ニッカン・コム杯ＳＤ賞（最終日）",
       "publish_group": "other",
       "time_type": "day",
       "status": "ready",
       "href": "./public/latest/car7/v56/index.html"
     },
     {
-      "venue_id": "v61",
-      "title": "玉野 FⅡ ＭＮＦ 年末年始はチャリロト杯（最終日）",
-      "publish_group": "other",
-      "time_type": "midnight",
-      "status": "ready",
-      "href": "./public/latest/car7/v61/index.html"
-    },
-    {
       "venue_id": "v62",
-      "title": "広島 FⅠ サンフレッチェ広島チャリロト杯（初日）",
+      "title": "広島 FⅠ サンフレッチェ広島チャリロト杯（2日目）",
       "publish_group": "other",
       "time_type": "night",
       "status": "ready",
@@ -59,15 +51,23 @@
     },
     {
       "venue_id": "v75",
-      "title": "松山 FⅡ 四国東通杯×ウィンチケット杯（初日）",
+      "title": "松山 FⅡ 四国東通杯×ウィンチケット杯（2日目）",
       "publish_group": "other",
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v75/index.html"
     },
     {
+      "venue_id": "v81",
+      "title": "小倉 FⅡ 前検日コメならウィンチケット杯（初日）",
+      "publish_group": "other",
+      "time_type": "midnight",
+      "status": "ready",
+      "href": "./public/latest/car7/v81/index.html"
+    },
+    {
       "venue_id": "v86",
-      "title": "別府 FⅡ 旅助杯（2日目）",
+      "title": "別府 FⅡ 旅助杯（最終日）",
       "publish_group": "other",
       "time_type": "morning",
       "status": "ready",
