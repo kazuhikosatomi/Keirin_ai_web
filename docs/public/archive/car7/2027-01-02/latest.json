@@ -8,6 +8,14 @@
       "time_type": "morning",
       "status": "ready",
       "href": "./public/latest/car7/v75/index.html"
+    },
+    {
+      "venue_id": "v86",
+      "title": "別府 FⅡ 旅助杯（最終日）",
+      "publish_group": "other",
+      "time_type": "morning",
+      "status": "ready",
+      "href": "./public/latest/car7/v86/index.html"
     }
   ]
 }
