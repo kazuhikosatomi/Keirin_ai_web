@@ -28,16 +28,16 @@
     },
     "38": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 8,
+        "hits": 2,
+        "stake": 8000,
+        "returned": 890
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 8,
+        "hits": 2,
+        "stake": 8000,
+        "returned": 9230
       }
     },
     "53": {
