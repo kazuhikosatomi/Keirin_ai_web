@@ -26,6 +26,14 @@
       "href": "./public/latest/car7/v56/index.html"
     },
     {
+      "venue_id": "v62",
+      "title": "広島 FⅠ サンフレッチェ広島チャリロト杯（2日目）",
+      "publish_group": "other",
+      "time_type": "night",
+      "status": "ready",
+      "href": "./public/latest/car7/v62/index.html"
+    },
+    {
       "venue_id": "v75",
       "title": "松山 FⅡ 四国東通杯×ウィンチケット杯（2日目）",
       "publish_group": "other",
