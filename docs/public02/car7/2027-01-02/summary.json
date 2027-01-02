@@ -14,16 +14,16 @@
   "results": {
     "23": {
       "tickets": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 7,
+        "hits": 3,
+        "stake": 7000,
+        "returned": 2740
       },
       "formation": {
-        "settled": 0,
-        "hits": 0,
-        "stake": 0,
-        "returned": 0
+        "settled": 7,
+        "hits": 3,
+        "stake": 8000,
+        "returned": 3670
       }
     },
     "38": {
